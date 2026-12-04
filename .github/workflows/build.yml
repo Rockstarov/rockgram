@@ -53,7 +53,6 @@ jobs:
             --configurationPath=build/rockgram-appstore-configuration.json \
             --codesigningInformationPath=build-system/fake-codesigning \
             --configuration=release_arm64 \
-            --disableProvisioningProfiles \
             --buildNumber="$BUILD_NUMBER"
 
           mkdir -p build/artifacts
